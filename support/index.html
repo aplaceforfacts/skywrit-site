@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support — SkyWrit</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #0a0a0f;
+      color: #d8d8e8;
+      line-height: 1.7;
+      padding: 2rem 1rem;
+    }
+    .wrap { max-width: 680px; margin: 0 auto; }
+    .back { display: inline-block; color: #8888ff; text-decoration: none; font-size: 0.9rem; margin-bottom: 2rem; }
+    .back:hover { text-decoration: underline; }
+    h1 { font-size: 2rem; font-weight: 700; color: #fff; margin-bottom: 0.25rem; }
+    .meta { font-size: 0.875rem; color: #666688; margin-bottom: 3rem; }
+    h2 { font-size: 1.125rem; font-weight: 600; color: #fff; margin: 2.5rem 0 0.75rem; }
+    p { margin-bottom: 1rem; color: #b8b8cc; }
+    ul { padding-left: 1.5rem; margin-bottom: 1rem; color: #b8b8cc; }
+    li { margin-bottom: 0.4rem; }
+    a { color: #8888ff; }
+    a:hover { text-decoration: underline; }
+    strong { color: #e8e8f0; }
+    code { background: #1a1a2a; padding: 0.1rem 0.4rem; border-radius: 3px; color: #d8d8e8; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← SkyWrit</a>
+    <h1>Support</h1>
+    <p class="meta">SkyWrit is a one-person project. We read every email.</p>
+
+    <h2>Contact</h2>
+    <p>Questions, bug reports, feature requests, or feedback from a flight you took:</p>
+    <p><strong><a href="mailto:team@skywrit.app">team@skywrit.app</a></strong></p>
+    <p>Replies typically arrive within a few days.</p>
+
+    <h2>Frequently asked</h2>
+
+    <p><strong>Why isn't my flight number recognized?</strong><br>
+    SkyWrit covers US domestic routes only. International flights and routes outside our supported corridor catalog will fall back to a manual route picker — pick the closest origin/destination pair and SkyWrit will load that corridor.</p>
+
+    <p><strong>Why does the app need location access "Always"?</strong><br>
+    Flights are long. The app needs to keep tracking your position when the screen sleeps or you switch to another app, so landmarks keep updating in the background and notifications fire at the right moment. Location data stays on your device — see our <a href="../privacy/">privacy policy</a>.</p>
+
+    <p><strong>The app says "no GPS" mid-flight.</strong><br>
+    Aircraft windows attenuate GPS, especially over Wi-Fi-only iPads. Move the device closer to the window, give it 30–60 seconds, and SkyWrit will reacquire. Cellular iPhones tend to do better than Wi-Fi-only iPads.</p>
+
+    <p><strong>I want a route that isn't supported yet.</strong><br>
+    Email us with the airport pair (e.g., <code>BOS → SFO</code>) and we'll prioritize adding it.</p>
+
+    <p><strong>How do I delete my flight history?</strong><br>
+    Settings → Reset Session History. SkyWrit doesn't store flight data on a server, so deleting on-device is the only place you need to delete from.</p>
+
+    <h2>Bug reports</h2>
+    <p>If you hit a crash or an obvious glitch, the most useful thing you can include is:</p>
+    <ul>
+      <li>Device model + iOS version</li>
+      <li>The route you were on (origin / destination)</li>
+      <li>Roughly how far into the flight</li>
+      <li>What you were doing right before it broke</li>
+    </ul>
+
+    <h2>App Store</h2>
+    <p>For App Store-specific issues (purchases, subscriptions, refunds), Apple handles those directly: <a href="https://support.apple.com/en-us/HT204084">reportaproblem.apple.com</a>.</p>
+  </div>
+</body>
+</html>
