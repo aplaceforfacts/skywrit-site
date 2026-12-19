@@ -45,8 +45,8 @@
   </style>
 </head>
 <body>
-  <!-- Holiday sale banner: add class "on" to show it, and set the end date. -->
-  <div class="banner" id="sale">Home for the Holidays: SkyWrit is free until [end date].</div>
+  <!-- Holiday sale banner: shows until the sale ends, then hides itself. -->
+  <div class="banner" id="sale">Home for the Holidays: SkyWrit is free through January 31.</div>
 
   <header>
     <div class="wrap">
@@ -99,5 +99,9 @@
       <p>SkyWrit is for passengers' enjoyment only and is not a navigation tool.</p>
     </div>
   </footer>
+  <script>
+    { const end = new Date(2027, 1, 1); // Feb 1, 2027, local time
+      if (new Date() < end) document.getElementById('sale').classList.add('on'); }
+  </script>
 </body>
 </html>
